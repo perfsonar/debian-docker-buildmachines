@@ -19,7 +19,7 @@ show_help() {
         - Build the current directory
 
     Arguments understood:
-        -o OS to build on (defaults to u22, the oldes OS we support), needs to be in lower case
+        -o OS to build on (defaults to d12, the oldes OS we support), needs to be in lower case
            short form like d11 or u22
 
     Environment variables that can be set:
@@ -221,7 +221,7 @@ fi
 # Currently (20230328) the packages that need to be built first are: ethr, jq, oniguruma and python-vine
 sudo rm -f ${RESULTS_DIR}/unibuild/* || fail "Cannot empty ${RESULTS_DIR}/unibuild/ dir, check your sudo rules."
 
-if [ -n "$UNIBUILD_BUILD_OPTS" ]; then
+if [ -z "$UNIBUILD_BUILD_OPTS" ]; then
     echo -e "\n\033[1mFirst loop on all additonal OSes\033[0m (${OSes[@]}) \033[1mthat need specially crafted packages.\033[0m"
     # We get the list from all Makefile using the OS_PACKAGING macro
     # plus a diff between the unibuild-order on the main OS and the OSes, excluding the already listed packages
