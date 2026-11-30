@@ -221,6 +221,7 @@ fi
 # Currently (20230328) the packages that need to be built first are: ethr, jq, oniguruma and python-vine
 sudo rm -f ${RESULTS_DIR}/unibuild/* || fail "Cannot empty ${RESULTS_DIR}/unibuild/ dir, check your sudo rules."
 
+echo -e "The \033[1mdefault build OS\033[0m is \033[1m${OS}\033[0m"
 if [ -z "$UNIBUILD_BUILD_OPTS" ]; then
     echo -e "\n\033[1mFirst loop on all additonal OSes\033[0m (${OSes[@]}) \033[1mthat need specially crafted packages.\033[0m"
     # We get the list from all Makefile using the OS_PACKAGING macro
@@ -246,8 +247,14 @@ if [ -z "$UNIBUILD_BUILD_OPTS" ]; then
         echo -e "\nNo specially crafted package needed."
     else
         echo -e "\nThe full list of specially crafted packages -"$(echo $pos | wc -w)" - is:\n$pos"
-        pos=$(echo "$pos" | grep -vE "iperf3@(u24|d11|d12)" | grep -vE "ethr@u24")
-        echo -e "\nBut we're going to build only the following packages -"$(echo $pos | wc -w)"- at the very end:\n$pos"
+        if [[ "$REL" == "5.3" ]]; then
+            # Default build OS for 5.3 is D12. So, only build iperf3-ssl3 on d12
+            pos=$(echo "$pos" | grep -vE "iperf3@" | grep -vE "ethr@")
+        else
+            # Default build OS for 5.3 should be U22. Only build iperf3-ssl3 and ethr on u22
+            pos=$(echo "$pos" | grep -vE "iperf3@" | grep -vE "ethr@")
+        fi
+        echo -e "\nBut we're going to build only the following packages -"$(echo $pos | wc -w)" - at the very end of the build process:\n$pos"
     fi
 fi
 # TODO: Make Unibuild use the local repository to solve circular dependencies
