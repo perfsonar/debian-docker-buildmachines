@@ -154,14 +154,4 @@ services:
     image: ghcr.io/perfsonar/unibuild/u26:latest@sha256:6db128a94c078525a658d50dd967d6fc09bbf5110b762fc120cca5ba14d7fb4c
     command: bash -c "sleep infinity"
     volumes: *default-volumes
-  u26_armv7:
-    platform: "linux/arm/v7"
-    image: ghcr.io/perfsonar/unibuild/u26:latest@sha256:8a81a8bd183310c2d265f0f4d5ecdcb2fbfff68c93772411766aa3c631564f2c
-    command: bash -c "sleep infinity"
-    volumes: *default-volumes
-  u26_ppc64le:
-    platform: "linux/ppc64le"
-    image: ghcr.io/perfsonar/unibuild/u26:latest@sha256:05c0005fb2ddbf72ba81636cf350185d97cb21ccf21b7c37576f74106e0a1194
-    command: bash -c "sleep infinity"
-    volumes: *default-volumes
 

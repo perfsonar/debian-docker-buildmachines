@@ -106,7 +106,7 @@ export OS OSes REPO COMPOSE_FILE DIR_TO_BE_BUILT
 # ARCHES='linux/amd64' ./build-with-unibuild
 # ARCHES='linux/amd64 linux/arm64' ./build-with-unibuild
 if [ -z "$ARCHES" ]; then
-    ARCHES='linux/amd64 linux/arm64 linux/armv7 linux/ppc64le'
+    ARCHES='linux/amd64 linux/arm64'
 fi
 if [ `uname -m` == "x86_64" ]; then
     MY_ARCH="amd64"
