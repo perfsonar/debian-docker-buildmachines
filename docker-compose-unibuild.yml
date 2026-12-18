@@ -87,71 +87,71 @@ services:
     volumes: *default-volumes
   u20_amd64:
     platform: "linux/amd64"
-    image: ghcr.io/perfsonar/unibuild/u20:latest@sha256:86733bdd6dd388ea1d3197bba7a6c013d995b466afdf33ba74f84e21b4bde9ca
+    image: ghcr.io/perfsonar/unibuild/u20:latest@sha256:d1daa5e10406d9ffba8fd3b4e5fd460e3d37280f219bd756841cfa324b996116
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u20_arm64:
     platform: "linux/arm64"
-    image: ghcr.io/perfsonar/unibuild/u20:latest@sha256:c297b80a41be0f95c5a74017de816ff0b6d76773966a115ce79c445c55dd48eb
+    image: ghcr.io/perfsonar/unibuild/u20:latest@sha256:040910cd38c67c5a4fdcce8fef163348168f878a2a52d4c980c60b2b3d23a619
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u20_armv7:
     platform: "linux/arm/v7"
-    image: ghcr.io/perfsonar/unibuild/u20:latest@sha256:42dbabf7f9c9920d974803a97d38870b0fb900ae694e5bad5a366999b21f9106
+    image: ghcr.io/perfsonar/unibuild/u20:latest@sha256:b355f73f14fb423f213ed8d3f3ef8eba5dd638d7418a99dd4582565c3c3ff53e
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u20_ppc64le:
     platform: "linux/ppc64le"
-    image: ghcr.io/perfsonar/unibuild/u20:latest@sha256:c3349a3a8392c9a27056b029345737135d4d2452e0941fe2aabb7fd5a48bd18a
+    image: ghcr.io/perfsonar/unibuild/u20:latest@sha256:a87401a85f5f3326721a3cf34a0ac29044f481e58d1777650a8fe1faaba7024e
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u22_amd64:
     platform: "linux/amd64"
-    image: ghcr.io/perfsonar/unibuild/u22:latest@sha256:dda028714a12e9d7361d903cad680383edf36930b420504d64ca19bd64ef30a1
+    image: ghcr.io/perfsonar/unibuild/u22:latest@sha256:f0a526f80e682400ecefe1494df7b740f92c475c5e24955d433214e3ae1f97e9
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u22_arm64:
     platform: "linux/arm64"
-    image: ghcr.io/perfsonar/unibuild/u22:latest@sha256:ac4880f74f289d6301ca7a766d3a289c62d8c7f6927390ba5d04a53bc4c07644
+    image: ghcr.io/perfsonar/unibuild/u22:latest@sha256:f626c4a34fa6ca21889d48c5c4fdad011b91be6ec20a8089250a157fb9904ea4
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u22_armv7:
     platform: "linux/arm/v7"
-    image: ghcr.io/perfsonar/unibuild/u22:latest@sha256:103b1f5ca92976028bc6137600571bd0e4cd639f50798800d78aaaddb5052f9f
+    image: ghcr.io/perfsonar/unibuild/u22:latest@sha256:2a0d5fdf4da4d2deadd156606db8601c774f6ffb0f4e8dad7b3da58f3f14991b
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u22_ppc64le:
     platform: "linux/ppc64le"
-    image: ghcr.io/perfsonar/unibuild/u22:latest@sha256:eaf49d8755d05de7db7bd32dd7bc03d0b38802348628f734145a629218804b9b
+    image: ghcr.io/perfsonar/unibuild/u22:latest@sha256:f4aa1a7939d40e4b3743345e694792fd7868b6a84d450df4890fa88b5e6432ae
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u24_amd64:
     platform: "linux/amd64"
-    image: ghcr.io/perfsonar/unibuild/u24:latest@sha256:1240c1b22b1a385c2b4fb97667dedc236bac1bfe05ed547e60f675f47d8e2f40
+    image: ghcr.io/perfsonar/unibuild/u24:latest@sha256:e4d549696c8dfd59850b3ded4d87e69f15c2563a747bc164a0b53746c4c9fa58
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u24_arm64:
     platform: "linux/arm64"
-    image: ghcr.io/perfsonar/unibuild/u24:latest@sha256:170e409dbabf3f40db81a4c9e39be3e2d43439eaa37c3c37ac2dde9b6640517e
+    image: ghcr.io/perfsonar/unibuild/u24:latest@sha256:14d7a376720e8300564ab25a26495e310a553275abaf0bb62ee11f5759f47e30
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u24_armv7:
     platform: "linux/arm/v7"
-    image: ghcr.io/perfsonar/unibuild/u24:latest@sha256:8a81a8bd183310c2d265f0f4d5ecdcb2fbfff68c93772411766aa3c631564f2c
+    image: ghcr.io/perfsonar/unibuild/u24:latest@sha256:54011400587a0bdfccdde247a66ec09a54351ef4b65eb5cb88824ca662b58066
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u24_ppc64le:
     platform: "linux/ppc64le"
-    image: ghcr.io/perfsonar/unibuild/u24:latest@sha256:05c0005fb2ddbf72ba81636cf350185d97cb21ccf21b7c37576f74106e0a1194
+    image: ghcr.io/perfsonar/unibuild/u24:latest@sha256:338d0ba929dd5ffe9c86189f608f69cd3889aab8ddfe39d7fca8b404ae8fa092
     command: bash -c "sleep infinity"
   u26_amd64:
     platform: "linux/amd64"
-    image: ghcr.io/perfsonar/unibuild/u26:latest@sha256:d2d5dd3bdbc7a0fc3ff49b5ef98d39a4801f3c2e588e47773287416e027c9ff9
+    image: ghcr.io/perfsonar/unibuild/u26:latest@sha256:1cf4f1afeed8fbdfc9c6d4666e27c58662d6fa2809a7bdba128f7a3c93d39c70
     command: bash -c "sleep infinity"
     volumes: *default-volumes
   u26_arm64:
     platform: "linux/arm64"
-    image: ghcr.io/perfsonar/unibuild/u26:latest@sha256:6db128a94c078525a658d50dd967d6fc09bbf5110b762fc120cca5ba14d7fb4c
+    image: ghcr.io/perfsonar/unibuild/u26:latest@sha256:1fa6b3c3f3804a02d12cb9d26c0f1fd22605f9627905e6b432ca8e04a52f1867
     command: bash -c "sleep infinity"
     volumes: *default-volumes
 
